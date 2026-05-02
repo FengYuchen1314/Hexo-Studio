@@ -1,8 +1,8 @@
 # Hexo Studio
 
-> **⚠️ 本项目已停止维护，不会再更新。欢迎 Fork 后继续开发。**
+> **📌 本项目目前功能已完善，作者暂无时间继续扩展新功能（如 Hugo 等其他框架支持、更多部署方式等）。现有功能可正常使用，欢迎 Fork 后按需扩展开发。**
 >
-> **⚠️ This project is no longer maintained and will not receive further updates. Forks are welcome.**
+> **📌 This project is feature-complete for its current scope. The author has no time to extend it further (e.g., Hugo support, more deployment targets, etc.). Existing features work as-is. Forks are welcome to build upon it.**
 
 ---
 
