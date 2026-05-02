@@ -10,7 +10,8 @@
 
 A cross-platform desktop client for managing Hexo blogs, built with Electron and React.
 
-[English](#english) | 中文
+<img width="2774" height="1730" alt="image" src="https://github.com/user-attachments/assets/3e7756ea-c1f8-4523-8e76-44a6622762cc" />
+
 
 ---
 
