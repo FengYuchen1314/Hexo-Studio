@@ -1,0 +1,61 @@
+appId: com.hexostudio.app
+productName: Hexo Studio
+copyright: Copyright © 2024 Hexo Studio
+directories:
+  buildResources: build
+  output: release
+files:
+  - dist
+  - dist-electron
+  - package.json
+win:
+  target:
+    - nsis
+  icon: build/icon.png
+mac:
+  target:
+    - dmg
+  icon: build/icon.png
+linux:
+  target:
+    - AppImage
+    - deb
+    - rpm
+  icon: build/icon.png
+  category: Utility
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  shortcutName: Hexo Studio
+  uninstallDisplayName: Hexo Studio
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+dmg:
+  title: "Hexo Studio"
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications
+deb:
+  depends:
+    - libgtk-3-0
+    - libnotify4
+    - libnss3
+    - libxss1
+    - libxtst6
+    - xdg-utils
+rpm:
+  depends:
+    - gtk3
+    - libnotify
+    - nss
+    - libXScrnSaver
+    - libXtst
+    - xdg-utils
+extraResources:
+  - from: node_modules/better-sqlite3
+    to: better-sqlite3
